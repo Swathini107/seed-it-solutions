@@ -17,12 +17,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - **PYTHON3**: 1 solution
 - **C**: 1 solution
 - **C++**: 1 solution
+- **JAVA**: 1 solution
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-09 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | python3, c, c++ | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
+| 2026-12-09 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | python3, c, c++, java | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 
 ## Problem Index by Level & Category
 
@@ -31,7 +32,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 #### Math (1)
 
-- [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python3, c, c++)
+- [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python3, c, c++, java)
 
 </details>
 
