@@ -1,17 +1,27 @@
 {
-  "version": "1.0.0",
-  "lastSynced": "2026-12-08T10:24:05.722Z",
+  "version": "2.0.0",
+  "lastSynced": "2026-12-09T10:37:07.845Z",
   "problems": {
     "Q0.2": {
       "questionId": "Q0.2",
       "title": "Print Newline Escape Sequence",
-      "category": "General",
-      "difficulty": "Medium",
-      "folderPath": "Problems/general/q0-2-print-newline-escape-sequence",
-      "languages": [
-        "python3"
+      "slug": "basic-level-0-datatypes-2",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
       ],
-      "lastSolvedAt": "2026-12-08T10:24:05.722Z"
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.2-print-newline-escape-sequence",
+      "languages": [
+        "python3",
+        "c"
+      ],
+      "lastSolvedAt": "2026-12-09T10:37:07.845Z"
     }
-  }
+  },
+  "projects": {}
 }
