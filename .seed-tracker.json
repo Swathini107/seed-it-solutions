@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-09T10:37:07.845Z",
+  "lastSynced": "2026-12-09T10:39:27.015Z",
   "problems": {
     "Q0.2": {
       "questionId": "Q0.2",
@@ -18,9 +18,10 @@
       "folderPath": "Problems/Level-1/Math/Q0.2-print-newline-escape-sequence",
       "languages": [
         "python3",
-        "c"
+        "c",
+        "c++"
       ],
-      "lastSolvedAt": "2026-12-09T10:37:07.845Z"
+      "lastSolvedAt": "2026-12-09T10:39:27.015Z"
     }
   },
   "projects": {}
