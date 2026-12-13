@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-13T10:04:17.630Z",
+  "lastSynced": "2026-12-13T10:04:54.953Z",
   "problems": {
     "Q0.2": {
       "questionId": "Q0.2",
@@ -41,9 +41,10 @@
       "languages": [
         "c",
         "c++",
-        "java"
+        "java",
+        "python3"
       ],
-      "lastSolvedAt": "2026-12-13T10:04:17.630Z"
+      "lastSolvedAt": "2026-12-13T10:04:54.953Z"
     }
   },
   "projects": {}

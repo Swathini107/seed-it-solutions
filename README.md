@@ -17,13 +17,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - **C**: 2 solutions
 - **C++**: 2 solutions
 - **JAVA**: 2 solutions
-- **PYTHON3**: 1 solution
+- **PYTHON3**: 2 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-13 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | c, c++, java | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
+| 2026-12-13 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | c, c++, java, python3 | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
 | 2026-12-09 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | python3, c, c++, java | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 
 ## Problem Index by Level & Category
@@ -34,7 +34,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 #### Math (2)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python3, c, c++, java)
-- [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (c, c++, java)
+- [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (c, c++, java, python3)
 
 </details>
 
