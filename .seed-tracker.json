@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-13T10:03:21.289Z",
+  "lastSynced": "2026-12-13T10:04:17.630Z",
   "problems": {
     "Q0.2": {
       "questionId": "Q0.2",
@@ -40,9 +40,10 @@
       "folderPath": "Problems/Level-1/Math/Q0.3-print-percent-symbols",
       "languages": [
         "c",
-        "c++"
+        "c++",
+        "java"
       ],
-      "lastSolvedAt": "2026-12-13T10:03:21.289Z"
+      "lastSolvedAt": "2026-12-13T10:04:17.630Z"
     }
   },
   "projects": {}
